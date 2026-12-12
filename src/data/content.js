@@ -508,7 +508,7 @@ export const projects = [
     title: 'YokoTech — Retail & Operations Platform',
     category: 'products',
     description:
-      'Platform behind YokoTech, the retail and IT business I co-founded — a web presence plus an internal operations layer covering quotes, tenders, reporting, and site health checks.',
+      'Platform behind yokotech.pk, the retail and IT business I co-founded and lead engineering on — a web presence plus an internal operations layer covering quotes, tenders, reporting, and site health checks.',
     highlights: [
       'Quote and tender pipeline from enquiry through to won or lost',
       'Reporting dashboards built on the operational data model',
@@ -578,11 +578,11 @@ export const experience = [
   },
   {
     period: '2024 — Present',
-    role: 'Co-Founder',
-    company: 'YokoTech',
+    role: 'Co-Founder & Lead Engineer',
+    company: 'YokoTech (yokotech.pk)',
     location: 'Rawalpindi, Pakistan',
     points: [
-      'Co-founded a retail and IT business, and built the platform behind it — web presence plus an internal operations layer.',
+      'Co-founded a retail and IT business and lead engineering on yokotech.pk — the web presence plus the internal operations layer behind it.',
       'Built the quote and tender pipeline, reporting dashboards, and site health tooling used day to day.'
     ]
   },

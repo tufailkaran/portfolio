@@ -2,15 +2,41 @@ export const profile = {
   name: 'Muhammad Tufail',
   role: 'Senior Magento / Adobe Commerce Developer',
   tagline:
-    'Software engineer specializing in Adobe Commerce, warehouse automation, and scalable ecosystem engineering.',
+    'Software engineer specializing in Adobe Commerce, warehouse automation, and scalable ecosystem engineering. Co-founder of BeingSoft and YokoTech.',
   availability: 'Open to new opportunities'
 };
+
+export const marqueeItems = [
+  'Magento 2 / Adobe Commerce',
+  'PHP 8.4',
+  'Laravel',
+  'React + TypeScript',
+  'GraphQL',
+  'Node.js',
+  'MySQL',
+  'OpenSearch',
+  'Redis / Valkey',
+  'Docker',
+  'Warehouse Automation',
+  'Shipping APIs',
+  'AI Integration',
+  'Performance Tuning'
+];
+
+export const heroRoles = [
+  'Adobe Commerce Engineer',
+  'Warehouse Automation Specialist',
+  'Laravel & React Developer',
+  'AI Tooling Builder'
+];
 
 export const projectCategories = [
   { key: 'all', label: 'All Projects' },
   { key: 'magento', label: 'Magento / Adobe Commerce' },
   { key: 'warehouse', label: 'Warehouse & Logistics' },
   { key: 'fullstack', label: 'Full Stack' },
+  { key: 'ai', label: 'AI & Dev Tools' },
+  { key: 'products', label: 'Products & SaaS' },
   { key: 'wordpress', label: 'WordPress' }
 ];
 
@@ -286,6 +312,211 @@ export const projects = [
     tech: ['WordPress', 'WooCommerce', 'PHP'],
     image: 'covers/woo-subs.svg',
     icon: '🧩'
+  },
+  {
+    title: 'BeingSoft — Software & Extensions Studio',
+    category: 'products',
+    featured: true,
+    description:
+      'Software studio I co-founded, delivering websites, eCommerce stores, Laravel and SaaS applications, commercial extensions, and post-launch support under one brand.',
+    highlights: [
+      'End-to-end delivery: discovery, build, deployment, and ongoing support',
+      'Productised extension and SaaS work alongside client projects',
+      'Consistent engineering standards across every engagement'
+    ],
+    tech: ['Laravel', 'Magento 2', 'React.js', 'SaaS', 'WordPress'],
+    image: 'covers/beingsoft.svg',
+    icon: '🧱'
+  },
+  {
+    title: 'YouTubeFactory — Multi-Channel Automation Platform',
+    category: 'ai',
+    featured: true,
+    description:
+      'Multi-tenant content automation platform that researches, scripts, voices, renders, and publishes video across many channels, each with its own AI provider, voice, schedule, and OAuth credentials.',
+    highlights: [
+      'Per-channel configuration resolved through sparse overrides over global defaults',
+      'Multi-tenant publishing: every channel resolves its own credentials',
+      'Laravel + React/TypeScript control plane driving a Python/FastAPI media pipeline',
+      '~296 automated tests with an enforced quality gate'
+    ],
+    tech: ['Laravel', 'React', 'TypeScript', 'FastAPI', 'FFmpeg', 'Redis', 'LLM APIs'],
+    image: 'covers/youtube-factory.svg',
+    icon: '🎬'
+  },
+  {
+    title: 'MAGI — Magento Development Intelligence Platform',
+    category: 'ai',
+    featured: true,
+    description:
+      'Fully offline code-intelligence platform for Magento codebases: deterministic resolvers for plugin chains, preferences, observers, routes, and ACL, with hybrid BM25 + vector retrieval over an indexed project.',
+    highlights: [
+      'Resolvers compute the answer; the language model only narrates it',
+      '100% offline — no code or credentials leave the machine',
+      'Ships as an MCP server for direct use inside AI coding tools',
+      'One-command Docker deployment alongside the Magento source tree'
+    ],
+    tech: ['FastAPI', 'SQLite', 'Qdrant', 'Ollama', 'RAG', 'Docker', 'MCP'],
+    image: 'covers/magi.svg',
+    icon: '🧭'
+  },
+  {
+    title: 'ZarPay — Laravel Payment Gateway Package',
+    category: 'fullstack',
+    featured: true,
+    description:
+      'Open-source Laravel package providing one unified API across six Pakistani payment gateways — JazzCash, EasyPaisa, Safepay, NayaPay, PayFast, and Raast.',
+    highlights: [
+      'Subscriptions, payment splits, invoices, QR payments, and automatic refunds',
+      '100+ file package validated by a 32-check offline harness and 120 Pest tests',
+      'Single driver contract so a new gateway drops in without touching app code'
+    ],
+    tech: ['Laravel', 'PHP 8', 'Pest', 'Payment APIs', 'Open Source'],
+    image: 'covers/zarpay.svg',
+    icon: '💳'
+  },
+  {
+    title: 'MTE_Flipbook — PDF to HTML5 Catalog Viewer',
+    category: 'magento',
+    description:
+      'Magento 2 module (plus a standalone WordPress plugin) that converts PDF catalogues into fast, self-hosted HTML5 flipbooks with WebP page bundles and a vanilla-JS viewer.',
+    highlights: [
+      'Cron-driven async conversion pipeline built on Poppler and Ghostscript',
+      'Custom frontend router serving clean /flipbooks/<url-key> URLs',
+      'Namespaced BEM markup so it never collides with host theme components',
+      'Prepared for open-source release with a stable public API'
+    ],
+    tech: ['Magento 2.4.9', 'PHP 8.4', 'WordPress', 'Poppler', 'Vanilla JS'],
+    image: 'covers/flipbook.svg',
+    icon: '📖'
+  },
+  {
+    title: 'MTE_ProductOptimize — AI Catalog Optimizer',
+    category: 'magento',
+    description:
+      'AI-powered Magento 2 module that audits and rewrites catalogue content, with seven interchangeable AI providers behind one pooled, rate-limited interface.',
+    highlights: [
+      'OpenAI, Anthropic, Gemini, Azure, OpenRouter, Ollama, and custom REST drivers',
+      'SEO analyzer running configurable checks against a product snapshot',
+      'Full revision history with rollback on every AI-applied change',
+      'PHP 8.4, PSR-12, PHPStan max, Rector-safe'
+    ],
+    tech: ['Magento 2', 'PHP 8.4', 'AI Providers', 'PHPStan', 'SEO'],
+    image: 'covers/product-optimize.svg',
+    icon: '✨'
+  },
+  {
+    title: 'ATSForge ResumeStudio',
+    category: 'magento',
+    description:
+      'Magento 2 admin module for resume parsing, ATS scoring, and AI-assisted candidate analysis, presented as a modern results dashboard.',
+    highlights: [
+      'Parses uploaded resumes and scores them against role criteria',
+      'AI-assisted analysis layered over a deterministic parser',
+      'Admin UI built on classic form blocks for rock-solid grid stability'
+    ],
+    tech: ['Magento 2', 'PHP', 'AI Integration', 'Admin UI'],
+    image: 'covers/atsforge.svg',
+    icon: '📄'
+  },
+  {
+    title: 'MTE DeveloperSuite — Magento Dev Assistant',
+    category: 'magento',
+    description:
+      'All-in-one Magento 2 developer suite spanning code quality, performance, security, upgrade, debug, database, documentation, testing, deployment, and monitoring engines.',
+    highlights: [
+      'Every engine exposes service contracts, REST + GraphQL, CLI, cron, and admin UI',
+      'Multi-provider AI engine shared across all analysis modules',
+      'Built to Marketplace standards for Adobe Commerce 2.4.9 / PHP 8.4'
+    ],
+    tech: ['Magento 2.4.9', 'PHP 8.4', 'GraphQL', 'CLI', 'PSR-12'],
+    image: 'covers/developer-suite.svg',
+    icon: '🛠️'
+  },
+  {
+    title: 'dubuy24 — Production Store Engineering',
+    category: 'magento',
+    description:
+      'Owning and engineering a live Magento 2 marketplace end to end — hosting and deployment, search and caching layers, a commercial theme stack, and custom module development.',
+    highlights: [
+      'Migrated the daily-deals stack off a third-party extension onto an in-house module',
+      'Deal data threaded through listing, PDP, minicart, cart, and checkout',
+      'Admin deal wizard rebuilt as a two-column stepper with a live preview panel',
+      'CSS custom-property token system introduced across the storefront'
+    ],
+    tech: ['Magento 2', 'PHP 8.4', 'Search & Caching', 'Docker'],
+    image: 'covers/dubuy24.svg',
+    icon: '🛍️'
+  },
+  {
+    title: 'Barabar — Shared Expense Splitting SaaS',
+    category: 'products',
+    description:
+      'Splitwise-style expense splitting app for groups, households, and trips, with local payment settlement through Easypaisa.',
+    highlights: [
+      'Group balances and who-owes-whom settlement maths',
+      'Easypaisa payouts routed to the collector, so no merchant account is required',
+      'Grew out of a household expense splitter into a general-purpose product'
+    ],
+    tech: ['Laravel', 'REST APIs', 'Easypaisa', 'SaaS'],
+    image: 'covers/barabar.svg',
+    icon: '🤝'
+  },
+  {
+    title: 'Restaurant POS with FBR Tax Integration',
+    category: 'products',
+    description:
+      'Point-of-sale system for a Pakistani pizza and burger restaurant, reporting to FBR for tax compliance with a toggle for offline operation, plus receipt printing and multi-branch support.',
+    highlights: [
+      'FBR tax reporting that can be enabled or disabled per deployment',
+      'Thermal receipt printer support for counter and kitchen tickets',
+      'Fully database-driven admin panel — menus, pricing, and branches are all dynamic'
+    ],
+    tech: ['Laravel', 'MySQL', 'FBR API', 'Receipt Printing', 'Multi-Branch'],
+    image: 'covers/restaurant-pos.svg',
+    icon: '🍕'
+  },
+  {
+    title: "Hameed's Clinic Management Software",
+    category: 'products',
+    description:
+      'Clinic and pharmacy management system covering products and stock, billing and invoicing, loans and debits, and sales reporting — running entirely on the local machine.',
+    highlights: [
+      'Single-file C++ local server with a browser-based UI, launched from one shortcut',
+      'Runs fully offline, so records never leave the premises',
+      'Stock, billing, credit ledger, and reporting in one workflow'
+    ],
+    tech: ['C++', 'HTML/JS', 'Local Server', 'Windows'],
+    image: 'covers/clinic.svg',
+    icon: '🏥'
+  },
+  {
+    title: 'DANOVA — Step-by-Step Maths Solver',
+    category: 'products',
+    description:
+      'Maths solver for FSc Part 1 / Class XI that accepts a typed question or a photo of an exercise and returns full step-by-step working rather than just the answer.',
+    highlights: [
+      'Photo-to-solution pipeline for handwritten and printed exercises',
+      'Shows the complete derivation, matching how the syllabus expects it written',
+      'Self-hosted from a local server and reachable from a phone on the same network'
+    ],
+    tech: ['Python', 'OCR', 'AI Integration', 'Self-Hosted'],
+    image: 'covers/danova.svg',
+    icon: '🧮'
+  },
+  {
+    title: 'YokoTech — Retail & Operations Platform',
+    category: 'products',
+    description:
+      'Platform behind YokoTech, the retail and IT business I co-founded — a web presence plus an internal operations layer covering quotes, tenders, reporting, and site health checks.',
+    highlights: [
+      'Quote and tender pipeline from enquiry through to won or lost',
+      'Reporting dashboards built on the operational data model',
+      'Operations surface exposed to AI tooling through an MCP server'
+    ],
+    tech: ['WordPress', 'PHP', 'MySQL', 'MCP', 'Reporting'],
+    image: 'covers/yokotech.svg',
+    icon: '🔧'
   }
 ];
 
@@ -333,6 +564,26 @@ export const experience = [
       'Optimizing inventory, performance, and multi-store setups; leading Magento 2 upgrades.',
       'Integrating APIs, Elasticsearch, and customized checkout for improved UX and conversions.',
       'Building analytics, API, and GraphQL layers for seamless external system connections.'
+    ]
+  },
+  {
+    period: '2024 — Present',
+    role: 'Co-Founder & Lead Engineer',
+    company: 'BeingSoft',
+    location: 'Pakistan · Remote',
+    points: [
+      'Co-founded a software studio delivering websites, eCommerce stores, Laravel and SaaS applications, and commercial extensions.',
+      'Lead the technical side: architecture, delivery standards, code review, and post-launch support.'
+    ]
+  },
+  {
+    period: '2024 — Present',
+    role: 'Co-Founder',
+    company: 'YokoTech',
+    location: 'Rawalpindi, Pakistan',
+    points: [
+      'Co-founded a retail and IT business, and built the platform behind it — web presence plus an internal operations layer.',
+      'Built the quote and tender pipeline, reporting dashboards, and site health tooling used day to day.'
     ]
   },
   {
@@ -424,6 +675,5 @@ export const contactInfo = {
   email: 'tufailkaran434@gmail.com',
   phone: '+92 317 9942601',
   linkedin: 'https://www.linkedin.com/in/tufailkaran/',
-  github: 'https://github.com/tufailkaran',
-  resume: 'Muhammad Tufail Resume.pdf'
+  github: 'https://github.com/tufailkaran'
 };
